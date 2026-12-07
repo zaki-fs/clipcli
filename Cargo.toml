@@ -2,6 +2,9 @@
 name = "clipcli"
 version = "0.1.0"
 edition = "2024"
+description = "Safe clipboard and hotkey helper for Windows terminals (universal copy, multiline paste guard, system tray)"
+license = "MIT"
+repository = "https://github.com/zaki-fs/clipcli"
 
 [dependencies]
 windows = { version = "0.58", features = [
